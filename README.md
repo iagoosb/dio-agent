@@ -57,8 +57,32 @@ Fale naturalmente, com as suas palavras. Nas primeiras vezes, vale usar um dos [
 | [Pesquisa na web](skills/web-search/SKILL.md) | Responde dúvidas atuais (versões, lançamentos, mercado) com fontes citadas | "Qual a versão estável do Node hoje?" |
 | [Revisão de portfólio](skills/portfolio-review/SKILL.md) | Dá feedback sobre o seu portfólio e GitHub antes de buscar vagas | "O que falta no meu GitHub para uma vaga júnior?" |
 | [Caminho AI Builder](skills/ai-builder-path/SKILL.md) | Ajuda você a escolher o próximo passo na Carreira AI Builder | "Qual Formação AI Builder combina comigo?" |
+| [Análise de vulnerabilidades](skills/vulnerability-analysis/SKILL.md) | Identifica, analisa e orienta a correção de vulnerabilidades em aplicações e ambientes autorizados | "Analise este código e procure possíveis vulnerabilidades." |
 
 A pesquisa na web usa a busca do seu harness. Se ele não tiver busca própria, veja [como conectar o You.com](docs/youcom-mcp.md), que tem uma opção gratuita.
+
+---
+
+## 🔐 Especialização em cibersegurança
+
+Este projeto também apresenta uma especialização educacional do DIO Agent voltada à **cibersegurança e à análise de vulnerabilidades**.
+
+A especialização foi desenvolvida por meio de uma skill dedicada, uma base de conhecimento complementar e ajustes nas instruções e na persona do agente.
+
+Com essa especialização, o agente passa a orientar atividades como:
+
+- Identificação e análise de vulnerabilidades em códigos e sistemas.
+- Explicação de causas técnicas e possíveis impactos.
+- Avaliação qualitativa de riscos e severidade.
+- Recomendações de correção baseadas em boas práticas.
+- Validação de correções e identificação de riscos adicionais.
+- Definição de escopo e planejamento responsável de análises de segurança.
+
+As atividades devem respeitar os limites de autorização definidos para cada ambiente, priorizando laboratórios e cenários controlados.
+
+**Documentação e testes:** [Testes e validação do DIO Agent](docs/testes-realizados.md).
+
+A especialização tem finalidade educacional e utiliza os recursos de configuração e conhecimento do agente. Ela não representa treinamento ou fine-tuning do modelo de inteligência artificial.
 
 ---
 
@@ -103,6 +127,18 @@ Quero escolher meu próximo passo na Carreira AI Builder.
 - Meu objetivo: [ex: mudar de carreira, tirar uma ideia do papel]
 ```
 
+**🔐 Análise de vulnerabilidades**
+
+```
+Quero analisar possíveis vulnerabilidades em um código ou ambiente autorizado.
+- Contexto: [explique o sistema ou laboratório]
+- Objetivo: [identificar, compreender ou corrigir uma vulnerabilidade]
+- Escopo e autorização: [descreva o que está autorizado e o que não está]
+- Código ou arquivos: [informe os caminhos ou compartilhe os arquivos]
+Analise os riscos, explique as causas técnicas e recomende correções.
+Não execute ações fora do escopo autorizado.
+```
+
 ---
 
 ## 🔄 Mantenha o DIO Agent atualizado
@@ -120,11 +156,31 @@ dio-agent/
 ├── CLAUDE.md                Atalho para o Claude Code
 ├── agent/
 │   ├── persona.md           A personalidade e o tom do agente
-│   └── knowledge/           O que o agente sabe sobre a DIO
-├── skills/                  Uma pasta por skill, cada uma com o seu SKILL.md
+│   └── knowledge/
+│       ├── dio-platform.md
+│       ├── learning-experiences.md
+│       └── security-basics.md
+├── skills/
+│   ├── study-plan/
+│   ├── unblock-challenge/
+│   ├── explain-concept/
+│   ├── web-search/
+│   ├── portfolio-review/
+│   ├── ai-builder-path/
+│   └── vulnerability-analysis/
+│       ├── SKILL.md
+│       └── README.md
+├── tests/
+│   └── sql-injection/
+│       └── app.py
 └── docs/
-    ├── glossary.md          Glossário de termos
-    └── youcom-mcp.md        Como conectar a busca do You.com
+    ├── glossary.md
+    ├── youcom-mcp.md
+    ├── testes-realizados.md
+    └── evidencias/
+        ├── 01-sqli-analise.png
+        ├── 02-sqli-validacao.png
+        └── 03-ubuntu-planejamento.png
 ```
 
 ---
